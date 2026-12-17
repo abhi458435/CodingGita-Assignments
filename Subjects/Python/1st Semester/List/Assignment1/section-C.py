@@ -49,8 +49,6 @@
 #Q15. Create a List Without Duplicate Values
 # numbers = [2, 4, 2, 5, 4, 6, 5, 7]
 
-# numbers = [2, 4, 2, 5, 4, 6, 5, 7]
-
 # unique_numbers = []
 
 # for num in numbers:
