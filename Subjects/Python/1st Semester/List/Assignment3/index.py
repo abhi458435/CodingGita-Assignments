@@ -146,4 +146,32 @@
 #     print(f"Row {k+1} Sum: {total}")
 
 
-#15
+# #15
+# r=int(input("Enter Your Row Number:"))
+# c=int(input("Enter Your Column Number:"))
+# my_list1=[]
+# for i in range(1,r+1):
+#     matrix1=[]
+#     for j in range(1,c+1):
+#         num=int(input(f"Enter Your {j} Number in matrix1:"))
+#         matrix1.append(num)
+#     my_list1.append(matrix1)
+# print(my_list1)
+# my_list2=[]
+# for p in range(1,r+1):
+#     matrix2=[]
+#     for q in range(1,c+1):
+#         num=int(input(f"Enter Your {q} Number in matrix2:"))
+#         matrix2.append(num)
+#     my_list2.append(matrix2)
+# print(my_list2)
+
+# result=[]
+# for k in range(r):
+#     total = []
+#     for l in range(c):
+#         total.append(my_list1[k][l]+my_list2[k][l])
+#     # print(f"Row {k+1} Sum: {total}")
+#     result.append(total)
+# print("Sum Matrix:",result)
+
